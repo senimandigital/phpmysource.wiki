@@ -1,1 +1,9 @@
-Magic JS adalah script automatisasi yang membuat kita hanya perlu mengerti html untuk membangun aplikasi dinamis.
+Magic JS adalah script automatisasi yang membuat kita hanya perlu mengerti html untuk membangun aplikasi dinamis. Kondisi saat framework Frontend sedang naik daun, ada banyak alternatif dan semuanya baik dan memiliki keunggulan masing-masing.
+
+Ada framework yang melakukan penyederhanaan pemrograman seperti jQuery, ada framework yang melakukan auto compile seperti Svelte yang membuat pemrograman semakin mudah, ada yang membuat pemrograman menjadi semakin rumit dan kompleks seperti Angular dan React, ada juga Framework yang mengambil kekuatan, keunggulan dari Framework lain dan membuatnya menjadi jauh lebih sederhana seperti Vue.
+
+Setelah semua perkembangan pesat framework belakangan ini ada satu yang ternyata masih kurang dan itu adalah Framework yang mengembalikan pemrograman ke Native DOM, seperti apa itu Native DOM. Native DOM adalah pemrograman berbasis DOM, kita bisa membuat kontrol input dengan menulis <input type="text" /> kita bisa mengganti model input menjadi input tanggal hanya dengan mengganti attribute type menjadi <input type="date" />.
+
+Jika hanya mempelajari DOM untuk membangun aplikasi, mungkin anak SMP saja sudah mampu melakukan-nya. diakui atau tidak ditahun 2002 saya saat itu masih duduk dibangku SLTA dan kebanyakan anak-anak sma bermain Mirc, Friendster dan menjadi Bloger dan anda pastinya masih ingat selain showup semua itu tentang apa.. ? tentang Template(Bot, CSS, HTML, Javascript).
+
+Sejak awal sebenarnya pemrograman itu menyenangkan, sampai akhir-nya Framework datang dan membuat kita tidak bisa memilih hal yang menurut kita menyenangkan. Kehadiran Framework membuat standar kerja baru, kita yang hanya menguasai CSS, HTML dan Javascript dianggap tidak mampu mengikuti perkembangan dan tidak layak berada didalam tim kerja profesional. Meskipun CSS, HTML dan Javascript sudah cukup untuk membangun aplikasi, tapi kondisi perlapangan kerja hari ini sudah sangat jauh berbeda.
