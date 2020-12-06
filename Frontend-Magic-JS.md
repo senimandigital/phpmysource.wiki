@@ -1,0 +1,1 @@
+Magic JS adalah script automatisasi yang membuat kita hanya perlu mengerti html untuk membangun aplikasi dinamis.
